@@ -1,70 +1,158 @@
-# Getting Started with Create React App
+# 🐹 Go Backend Developer — Complete Roadmap
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+An interactive roadmap to take you from Go beginner to production-ready backend developer, with topic-wise **interview Q&As** included. Built as a React app.
 
-## Available Scripts
+![Go Version](https://img.shields.io/badge/Go-1.21+-00ADD8?style=flat&logo=go&logoColor=white)
+![React](https://img.shields.io/badge/React-18+-61DAFB?style=flat&logo=react&logoColor=black)
+![License](https://img.shields.io/badge/License-MIT-green?style=flat)
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 📸 Preview
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+> 10 phases · 25+ weeks of structured learning · interview-ready Q&As per topic
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🗺️ What's Inside
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+| Phase | Topic | Duration |
+|-------|-------|----------|
+| 1 | Go Language Fundamentals | 3–4 weeks |
+| 2 | OOP Patterns & Interfaces | 2–3 weeks |
+| 3 | Concurrency (goroutines, channels, sync, context) | 3–4 weeks |
+| 4 | Standard Library & I/O | 2 weeks |
+| 5 | HTTP & REST API Development | 3–4 weeks |
+| 6 | Database & Persistence (SQL, GORM, Redis) | 3–4 weeks |
+| 7 | Authentication & Security | 2 weeks |
+| 8 | Testing (unit, mocks, benchmarks, fuzz) | 2 weeks |
+| 9 | Microservices & gRPC | 3–4 weeks |
+| 10 | DevOps & Production (Docker, K8s, pprof, OTel) | 2–3 weeks |
 
-### `npm run build`
+Each phase includes:
+- Structured subtopics to study
+- Most-asked interview questions with answers
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🚀 Getting Started
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Option 1 — Create React App
 
-### `npm run eject`
+```bash
+npx create-react-app go-roadmap
+cd go-roadmap
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Replace `src/App.js` with `golang_backend_roadmap.jsx`, then:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+npm start
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Open [http://localhost:3000](http://localhost:3000)
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
+### Option 2 — Vite (recommended, faster)
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```bash
+npm create vite@latest go-roadmap -- --template react
+cd go-roadmap
+npm install
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Copy `golang_backend_roadmap.jsx` into `src/`, then update `src/main.jsx`:
 
-### Code Splitting
+```jsx
+import App from './golang_backend_roadmap'
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```bash
+npm run dev
+```
 
-### Analyzing the Bundle Size
+Open [http://localhost:5173](http://localhost:5173)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+## 🎨 CSS Variables (required for local dev)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+The component uses CSS variables from Claude's design system. Add these to your `src/index.css` or `src/App.css` to make it work locally:
 
-### Advanced Configuration
+```css
+:root {
+  --color-text-primary: #0d1117;
+  --color-text-secondary: #57606a;
+  --color-background-primary: #ffffff;
+  --color-background-secondary: #f6f8fa;
+  --color-border-tertiary: rgba(0, 0, 0, 0.12);
+  --color-border-secondary: rgba(0, 0, 0, 0.25);
+  --border-radius-md: 8px;
+  --border-radius-lg: 12px;
+}
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
+## 🧭 How to Use the App
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+- **Phase tabs** (P1–P10) at the top — click to switch phases
+- **Topics tab** — shows all subtopics for that phase
+- **Interview Qs tab** — shows most-asked interview questions; click any question to reveal the answer
+- **Prev / Next** buttons to navigate phases sequentially
+- **Progress bar** shows how far through the roadmap you are
 
-### `npm run build` fails to minify
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 📚 Study Tips
+
+1. **Don't skip Phase 3 (Concurrency)** — it's Go's biggest differentiator and is heavily tested in interviews
+2. **Phase 5 + 6 together** are the core of any backend role — spend extra time here
+3. **Phase 9 (gRPC + Microservices)** is what separates mid-level from senior roles
+4. After each phase, revisit the interview questions without looking at the answers
+5. Build a small project after each phase to solidify the concepts
+
+---
+
+## 🛠️ Tech Stack
+
+- **React 18** — UI framework
+- **Vite / CRA** — build tooling
+- No external UI libraries — pure CSS variables + inline styles
+
+---
+
+## 📁 Project Structure
+
+```
+go-roadmap/
+├── src/
+│   ├── golang_backend_roadmap.jsx   # Main roadmap component
+│   ├── index.css                    # CSS variables (add manually)
+│   └── main.jsx                     # Entry point
+├── public/
+├── package.json
+└── README.md
+```
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! If you want to:
+- Add more interview questions
+- Add a new phase (e.g., GraphQL, WebSockets)
+- Improve the UI
+
+Please open an issue or submit a pull request.
+
+---
+
+## 📄 License
+
+MIT — free to use, share, and modify.
+
+---
+
+> Made with ❤️ for the Go community. If this helped you land a job, drop a ⭐ on the repo!
